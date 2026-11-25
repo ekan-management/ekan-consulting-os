@@ -6,6 +6,17 @@ listan i varje ny session under ett dygn efter en uppdatering, så skriv utan
 filnamn och tekniska termer. `tests/version.Tests.ps1` stoppar en release som
 saknar avsnittet.
 
+## 3.14.1 — 2026-11-25
+
+### För konsulten
+
+- Koppla inte in en Teamsyta i Cowork. Lägg en kopia av filerna i en egen arbetsmapp.
+
+### Ändrat
+
+- **Ramverkets `CLAUDE.md`, avsnitt 3.6:** regeln om synkade Teamsytor gäller
+  även Cowork.
+
 ## 3.14.0 — 2026-11-12
 
 ### För konsulten
