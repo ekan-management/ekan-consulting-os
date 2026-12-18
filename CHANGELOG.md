@@ -6,6 +6,22 @@ listan i varje ny session under ett dygn efter en uppdatering, så skriv utan
 filnamn och tekniska termer. `tests/version.Tests.ps1` stoppar en release som
 saknar avsnittet.
 
+## 3.15.0 — 2026-12-18
+
+### För konsulten
+
+- Ny skill: Claude kan läsa in ett uppdrags underlag så att du kan stå för läsningen utan att läsa allt själv. Säg "läs in underlaget". Du får en kort lista med de ställen du själv bör kontrollera.
+- Skillen kräver fyra Python-paket. Claude säger till om de saknas.
+
+### Nytt
+
+- **`skills/underlagsinlasning/`:** läser underlaget mot uppdragets syfte med två
+  oberoende läsare på styrande dokument. Skript kontrollerar att varje sida är
+  läst och att varje citat finns i källan, och slår ihop läsarna till
+  källanteckningar, ett regelregister och en jämförelse. Konsulten får ett
+  stickprov att kontrollera. Provkörd i två omgångar på ett avslutat uppdrag.
+  Testerna körs med `python -m pytest` i skillens mapp.
+
 ## 3.14.1 — 2026-11-25
 
 ### För konsulten

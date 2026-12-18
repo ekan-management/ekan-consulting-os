@@ -74,9 +74,10 @@ Alla Ekan-kommandon har prefix `/ekan:`. Använd `/help` i Claude Code för komp
 | `/ekan:jobb` | Listar aktiva projekt, föreslår to-do |
 | `/ekan:nytt-projekt` | Skapar ny projektmapp med Ekans standardstruktur |
 | `/ekan:projektdirektiv` | Genererar projektdirektiv som Word-fil |
+| `/ekan:underlagsinlasning` | Läser in ett uppdrags underlag med källkontroll och stickprov |
 | `/ekan:setup` | Legacy-cleanup + ramverks-installation |
 
-`nytt-projekt` och `projektdirektiv` är skills: Claude aktiverar dem också automatiskt när situationen matchar (t.ex. "vi har vunnit anbudet" → ny projektmapp) — slash-kommandot är den manuella vägen.
+`nytt-projekt`, `projektdirektiv` och `underlagsinlasning` är skills: Claude aktiverar dem också automatiskt när situationen matchar (t.ex. "vi har vunnit anbudet" → ny projektmapp) — slash-kommandot är den manuella vägen.
 
 ## Arkitektur
 
@@ -122,7 +123,7 @@ ekan-consulting-os/
 ├── .claude-plugin/plugin.json      Plugin-manifest
 ├── commands/                        Slash-kommandon (md-prompts)
 ├── hooks/                           PowerShell-hooks + hooks.json
-├── skills/                          Intro, nytt-projekt, projektdirektiv
+├── skills/                          Intro, nytt-projekt, projektdirektiv, underlagsinlasning
 ├── consulting/                      Ramverks-CLAUDE.md, ramverk/ + MY-CLAUDE.md template
 ├── onboarding/klistra-in.md         Onboarding-prompten för nya konsulter
 ├── config/permissions-template.json Permissions som /ekan:setup mergear in
